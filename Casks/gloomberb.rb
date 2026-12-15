@@ -1,6 +1,6 @@
 cask "gloomberb" do
-  version "0.21.1"
-  sha256 "de2a58d243a5f11e44f1e401cf456f8dcbefd4aca00527294dbe0e3e2f3ead44"
+  version "0.21.2"
+  sha256 "71e8994e3b4bf4dea42fc0414c0a5f1a2bddaa029d27f3d13708cb3eb68b7c1c"
 
   # No `verified:` here: Homebrew checks a GitHub release URL against the
   # homepage on its own now and warns that the parameter is deprecated (#916).
